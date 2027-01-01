@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="mountain" tvg-logo="https://streamgo-iptv-player.github.io/demo/mountain.jpg" group-title="Demo Channels",Mountain Evening - Demo Channel
+https://streamgo-iptv-player.github.io/demo/mountain.m3u8
+#EXTINF:-1 tvg-id="ocean" tvg-logo="https://streamgo-iptv-player.github.io/demo/ocean.jpg" group-title="Demo Channels",Ocean Light - Demo Channel
+https://streamgo-iptv-player.github.io/demo/ocean.m3u8
+#EXTINF:-1 tvg-id="aurora" tvg-logo="https://streamgo-iptv-player.github.io/demo/aurora.jpg" group-title="Demo Channels",Northern Lights - Demo Channel
+https://streamgo-iptv-player.github.io/demo/aurora.m3u8
+#EXTINF:120 tvg-logo="https://streamgo-iptv-player.github.io/demo/mountain.jpg" group-title="Demo Movies",Mountain Evening - Demo Movie
+https://streamgo-iptv-player.github.io/demo/mountain.mp4
+#EXTINF:120 tvg-logo="https://streamgo-iptv-player.github.io/demo/ocean.jpg" group-title="Demo Movies",Ocean Light - Demo Movie
+https://streamgo-iptv-player.github.io/demo/ocean.mp4
+#EXTINF:120 tvg-logo="https://streamgo-iptv-player.github.io/demo/aurora.jpg" group-title="Demo Movies",Northern Lights - Demo Movie
+https://streamgo-iptv-player.github.io/demo/aurora.mp4

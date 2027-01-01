@@ -87,7 +87,7 @@ main:focus { outline: none; }
 .intro p { max-width: 38em; margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--secondary); }
 .intro .meta { font-size: 15px; }
 
-/* Mac and Apple TV versions of a legal page */
+/* Mac, Apple TV and Android versions of a legal page */
 .intro:has(.tabs) { padding-bottom: 0; }
 .tabs { display: flex; gap: 8px; margin-top: 32px; }
 .tabs a {
